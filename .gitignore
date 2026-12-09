@@ -1,0 +1,26 @@
+# Exécutions / données
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pcap
+*.pcapng
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# Secrets locaux
+.env
+.env.*
+!*.example
+secrets.h
+secrets_*.h
+*_private.pem
+*_key.pem
+*.key
+# Artefacts Arduino
+build/
+*.bin
+*.elf
+*.map
